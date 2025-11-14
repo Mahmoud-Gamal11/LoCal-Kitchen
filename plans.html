@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meal Plans | LoCal Kitchen</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/plans.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="logo"><h2>LoCal <span>Kitchen</span></h2></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="plans.html" class="active">Meal Plans</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="nutrition.html">Nutrition</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#" class="btn-order">Order Now</a></li>
+      </ul>
+      <div class="menu-toggle">Menu</div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1 class="animate-fade-up">Weekly Meal Plans</h1>
+      <p class="animate-fade-up delay-1">1200–1800 cal/day. Chef-crafted. Delivered fresh.</p>
+    </div>
+  </section>
+
+  <!-- Plans Grid -->
+  <section class="plans-section">
+    <div class="container">
+      <div class="plans-grid">
+        <div class="plan-card animate-scale" data-plan="weight-loss">
+          <div class="plan-header">
+            <h3>Weight Loss</h3>
+            <span class="cal-range">1200 cal/day</span>
+          </div>
+          <ul class="plan-features">
+            <li>5 meals/day</li>
+            <li>High protein</li>
+            <li>Zero sugar</li>
+          </ul>
+          <div class="price">$89 <span>/week</span></div>
+          <button class="btn-select">Select Plan</button>
+        </div>
+
+        <div class="plan-card animate-scale delay-1" data-plan="maintenance">
+          <div class="plan-header popular">
+            <span class="badge">Most Popular</span>
+            <h3>Maintenance</h3>
+            <span class="cal-range">1500 cal/day</span>
+          </div>
+          <ul class="plan-features">
+            <li>4 meals/day</li>
+            <li>Balanced macros</li>
+            <li>Variety daily</li>
+          </ul>
+          <div class="price">$99 <span>/week</span></div>
+          <button class="btn-select">Select Plan</button>
+        </div>
+
+        <div class="plan-card animate-scale delay-2" data-plan="muscle-gain">
+          <div class="plan-header">
+            <h3>Muscle Gain</h3>
+            <span class="cal-range">1800 cal/day</span>
+          </div>
+          <ul class="plan-features">
+            <li>6 meals/day</li>
+            <li>High protein</li>
+            <li>Post-workout boost</li>
+          </ul>
+          <div class="price">$119 <span>/week</span></div>
+          <button class="btn-select">Select Plan</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enhanced Footer -->
+  <footer class="footer-enhanced">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>LoCal Kitchen</h3>
+          <p>Elevated healthy dining. Zero compromise on taste.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="plans.html">Meal Plans</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>New Cairo, Egypt</p>
+          <p>+20 100 123 4567</p>
+          <p>hello@localkitchen.com</p>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email" required />
+            <button type="submit">Subscribe</button>
+          </form>
+          <p class="privacy-note">We respect your privacy. Unsubscribe anytime.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 LoCal Kitchen. All rights reserved. <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/plans.js"></script>
+</body>
+</html>

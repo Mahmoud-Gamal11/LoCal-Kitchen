@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu | LoCal Kitchen</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/menu.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">
+        <h2>LoCal <span>Kitchen</span></h2>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="plans.html">Meal Plans</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="nutrition.html">Nutrition</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="menu-toggle">☰</div>
+    </div>
+  </nav>
+
+  <section class="menu-page">
+    <div class="container">
+      <h1 class="section-title">Our Premium Menu</h1>
+      <p class="subtitle">Every dish under 500 calories. Every flavor over 100%.</p>
+
+      <div class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="mains">Mains</button>
+        <button data-filter="sides">Sides</button>
+        <button data-filter="desserts">Desserts</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Mains -->
+        <div class="menu-card" data-category="mains" data-calories="280">
+          <img src="images/Menu/Grilled Sea.avif" alt="Grilled Fish" />
+          <div class="calorie-badge">280 cal</div>
+          <h3>Grilled Sea Bass</h3>
+          <p>Lemon-herb marinade, charred to perfection</p>
+          <span class="price">$18</span>
+          <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-card" data-category="mains" data-calories="320">
+          <img src="images/Menu/Brown Rice & Quinoa Mix.avif" alt="Grilled Chicken" />
+          <div class="calorie-badge">320 cal</div>
+          <h3>Herb-Grilled Chicken Breast</h3>
+          <p>Free-range, thyme & garlic rub</p>
+          <span class="price">$16</span>
+          <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-card" data-category="mains" data-calories="380">
+          <img src="images/Menu/Grass-Fed Grilled Steak.avif" alt="Grilled Beef" />
+          <div class="calorie-badge">380 cal</div>
+          <h3>Grass-Fed Grilled Steak</h3>
+          <p>Lean cut, pink salt, pepper crust</p>
+          <span class="price">$24</span>
+          <button class="add-btn">+</button>
+        </div>
+
+        <!-- Sides -->
+        <div class="menu-card" data-category="sides" data-calories="180">
+          <img src="images/Menu/premium_photo-1729961576176-501b5b7017ed.avif" alt="Quinoa" />
+          <div class="calorie-badge">180 cal</div>
+          <h3>Brown Rice & Quinoa Mix</h3>
+          <p>Steamed with olive oil & herbs</p>
+          <span class="price">$8</span>
+        </div>
+
+        <div class="menu-card" data-category="sides" data-calories="160">
+          <img src="images/Menu/Steamed Basmati Rice.avif" alt="Basmati" />
+          <div class="calorie-badge">160 cal</div>
+          <h3>Steamed Basmati Rice</h3>
+          <p>Light, fluffy, zero oil</p>
+          <span class="price">$6</span>
+        </div>
+
+        <div class="menu-card" data-category="sides" data-calories="220">
+          <img src="images/Menu/photo-1546069901-ba9599a7e63c.avif" alt="Charcoal Potato" />
+          <div class="calorie-badge">220 cal</div>
+          <h3>Charcoal-Roasted Sweet Potato</h3>
+          <p>Skin-on, sea salt, rosemary</p>
+          <span class="price">$9</span>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-card" data-category="desserts" data-calories="190">
+          <img src="images/Menu/Sweet Potato with Nuts.avif" alt="Sweet Potato Dessert" />
+          <div class="calorie-badge">190 cal</div>
+          <h3>Sweet Potato with Nuts</h3>
+          <p>Roasted, topped with almonds & cinnamon</p>
+          <span class="price">$7</span>
+        </div>
+
+        <div class="menu-card" data-category="desserts" data-calories="210">
+          <img src="images/Menu/Protein Oats with Banana.avif" alt="Oats" />
+          <div class="calorie-badge">210 cal</div>
+          <h3>Protein Oats with Banana</h3>
+          <p>Overnight oats, whey, fresh banana</p>
+          <span class="price">$6</span>
+        </div>
+
+        <div class="menu-card" data-category="desserts" data-calories="140">
+          <img src="images/Menu/Greek Yogurt & Pomegranate.avif" alt="Greek Yogurt" />
+          <div class="calorie-badge">140 cal</div>
+          <h3>Greek Yogurt & Pomegranate</h3>
+          <p>0% fat, fresh seeds, honey drizzle</p>
+          <span class="price">$5</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>LoCal Kitchen</h3>
+          <p>Elevated healthy eating. Zero compromise.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul><li><a href="menu.html">Menu</a></li><li><a href="plans.html">Meal Plans</a></li></ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>New Cairo, Egypt</p>
+          <p>+20 100 123 4567</p>
+        </div>
+      </div>
+      <p class="copyright">© 2025 LoCal Kitchen. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

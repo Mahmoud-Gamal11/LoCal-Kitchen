@@ -1,0 +1,120 @@
+.page-hero {
+  background: var(--gradient);
+  padding: 140px 0 80px;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.page-hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; width: 100%; height: 100px;
+  background: linear-gradient(transparent, var(--black));
+}
+
+.plans-section { padding: 80px 0; }
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.plan-card {
+  background: var(--dark);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid rgba(46,204,113,0.1);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.plan-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(46,204,113,0.15);
+}
+
+.plan-header {
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.plan-header.popular::before {
+  content: '';
+  position: absolute;
+  top: -10px; left: 50%;
+  transform: translateX(-50%);
+  width: 80%; height: 4px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.badge {
+  position: absolute;
+  top: -12px; right: -12px;
+  background: #e74c3c;
+  color: white;
+  font-size: 0.75rem;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.cal-range {
+  display: block;
+  color: var(--green);
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.plan-features {
+  list-style: none;
+  margin: 1.5rem 0;
+  text-align: left;
+}
+
+.plan-features li {
+  padding: 0.5rem 0;
+  position: relative;
+  padding-left: 1.8rem;
+  color: #ccc;
+}
+
+.plan-features li::before {
+  content: 'Checkmark';
+  position: absolute;
+  left: 0;
+  color: var(--green);
+  font-weight: bold;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  margin: 1rem 0;
+}
+
+.price span { font-size: 1rem; color: #aaa; }
+
+.btn-select {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 1rem;
+  transition: 0.3s;
+}
+
+.btn-select:hover {
+  transform: scale(1.05);
+}

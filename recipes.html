@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recipes | LoCal Kitchen</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/recipes.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="logo"><h2>LoCal <span>Kitchen</span></h2></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="plans.html">Meal Plans</a></li>
+        <li><a href="recipes.html" class="active">Recipes</a></li>
+        <li><a href="nutrition.html">Nutrition</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <!-- <li><a href="#" class="btn-order">Order Now</a></li> -->
+      </ul>
+      <div class="menu-toggle">Menu</div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1 class="animate-fade-up">Healthy Recipes</h1>
+      <p class="animate-fade-up delay-1">Cook like a chef. Eat like a pro.</p>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <section class="recipes-section">
+    <div class="container">
+      <div class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="breakfast">Breakfast</button>
+        <button data-filter="lunch">Lunch</button>
+        <button data-filter="dinner">Dinner</button>
+        <button data-filter="dessert">Dessert</button>
+      </div>
+
+      <!-- Recipes Grid -->
+      <div class="recipe-grid" id="recipeGrid">
+
+        <!-- Recipe 1 -->
+        <article class="recipe-card" data-category="breakfast" data-id="1">
+          <img src="images/Menu/Protein Overnight Oats.avif" alt="Protein Oats" />
+          <div class="cal-badge">210 cal</div>
+          <div class="recipe-info">
+            <h3>Protein Overnight Oats</h3>
+            <p>25g protein • 5 min prep</p>
+            <button class="btn-view" data-id="1">View Recipe</button>
+          </div>
+        </article>
+
+        <!-- Recipe 2 -->
+        <article class="recipe-card" data-category="lunch" data-id="2">
+          <img src="images/Menu/Quinoa Power Bowl.avif" alt="Quinoa Bowl" />
+          <div class="cal-badge">280 cal</div>
+          <div class="recipe-info">
+            <h3>Quinoa Power Bowl</h3>
+            <p>30g protein • 15 min</p>
+            <button class="btn-view" data-id="2">View Recipe</button>
+          </div>
+        </article>
+
+        <!-- Recipe 3 -->
+        <article class="recipe-card" data-category="dinner" data-id="3">
+          <img src="images/Menu/Grilled Sea.avif" alt="Grilled Fish" />
+          <div class="cal-badge">280 cal</div>
+          <div class="recipe-info">
+            <h3>Herb-Grilled Sea Bass</h3>
+            <p>35g protein • 20 min</p>
+            <button class="btn-view" data-id="3">View Recipe</button>
+          </div>
+        </article>
+
+        <!-- Recipe 4 -->
+        <article class="recipe-card" data-category="breakfast" data-id="4">
+          <img src="images/Menu/Green Detox Smoothie.avif" alt="Green Smoothie" />
+          <div class="cal-badge">150 cal</div>
+          <div class="recipe-info">
+            <h3>Green Detox Smoothie</h3>
+            <p>12g protein • 3 min</p>
+            <button class="btn-view" data-id="4">View Recipe</button>
+          </div>
+        </article>
+
+        <!-- Recipe 5 -->
+        <article class="recipe-card" data-category="lunch" data-id="5">
+          <img src="images/Menu/Kale & Chickpea Salad.avif" alt="Kale Salad" />
+          <div class="cal-badge">220 cal</div>
+          <div class="recipe-info">
+            <h3>Kale & Chickpea Salad</h3>
+            <p>18g protein • 10 min</p>
+            <button class="btn-view" data-id="5">View Recipe</button>
+          </div>
+        </article>
+
+        <!-- Recipe 6 -->
+        <article class="recipe-card" data-category="dessert" data-id="6">
+          <img src="images/Menu/Greek Yogurt Parfait.avif" alt="Greek Yogurt" />
+          <div class="cal-badge">140 cal</div>
+          <div class="recipe-info">
+            <h3>Greek Yogurt Parfait</h3>
+            <p>15g protein • 5 min</p>
+            <button class="btn-view" data-id="6">View Recipe</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RECIPE MODAL -->
+  <div class="recipe-modal" id="recipeModal">
+    <div class="modal-content">
+      <span class="close-modal">×</span>
+      <img id="modalImg" src="" alt="Recipe Image" />
+      <div class="modal-body">
+        <h2 id="modalTitle"></h2>
+        <div class="modal-cal" id="modalCal"></div>
+
+        <div class="modal-macros">
+          <div><span>Protein</span> <strong id="modalProtein"></strong></div>
+          <div><span>Carbs</span> <strong id="modalCarbs"></strong></div>
+          <div><span>Fats</span> <strong id="modalFats"></strong></div>
+        </div>
+
+        <h3>Ingredients</h3>
+        <ul id="modalIngredients"></ul>
+
+        <h3>Instructions</h3>
+        <ol id="modalSteps"></ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer-enhanced">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>LoCal Kitchen</h3>
+          <p>Elevated healthy dining. Zero compromise on taste.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram">Inst</a>
+            <a href="#" aria-label="Facebook">Face</a>
+            <a href="#" aria-label="Twitter">X</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="plans.html">Meal Plans</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="nutrition.html">Nutrition</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>New Cairo, Egypt</p>
+          <p>+20 100 123 4567</p>
+          <p>hello@localkitchen.com</p>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email" required />
+            <button type="submit">Subscribe</button>
+          </form>
+          <p class="privacy-note">We respect your privacy.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 LoCal Kitchen. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/recipes.js"></script>
+</body>
+</html>

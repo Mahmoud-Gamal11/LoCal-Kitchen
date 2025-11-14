@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nutrition Details | LoCal Kitchen</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/nutrition.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>LoCal <span>Kitchen</span></h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="plans.html">Meal Plans</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="nutrition.html" class="active">Nutrition</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <!-- <li><a href="#" class="btn-order">Order Now</a></li> -->
+            </ul>
+            <div class="menu-toggle">Menu</div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="animate-fade-up">Nutrition Breakdown</h1>
+            <p class="animate-fade-up delay-1">Protein • Carbs • Fats • Every gram calculated.</p>
+        </div>
+    </section>
+
+    <!-- Nutrition Grid -->
+    <section class="nutrition-section">
+        <div class="container">
+            <div class="nutrition-grid">
+
+                <!-- Meal 1 -->
+                <div class="meal-card animate-scale" data-meal="fish">
+                    <img src="images/Menu/Grilled Sea.avif" alt="Grilled Fish" />
+                    <div class="meal-header">
+                        <h3>Herb-Grilled Sea Bass</h3>
+                        <span class="total-cal">280 cal</span>
+                    </div>
+
+                    <div class="macros">
+                        <div class="macro">
+                            <span>Protein</span>
+                            <div class="progress protein">
+                                <div style="width: 75%"></div>
+                            </div>
+                            <span>35g</span>
+                        </div>
+                        <div class="macro">
+                            <span>Carbs</span>
+                            <div class="progress carbs">
+                                <div style="width: 15%"></div>
+                            </div>
+                            <span>8g</span>
+                        </div>
+                        <div class="macro">
+                            <span>Fats</span>
+                            <div class="progress fats">
+                                <div style="width: 10%"></div>
+                            </div>
+                            <span>12g</span>
+                        </div>
+                    </div>
+
+                    <button class="btn-details">View Full Details</button>
+
+                    <div class="details-panel">
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>Sea Bass fillet (150g)</li>
+                            <li>Olive oil (1 tsp)</li>
+                            <li>Fresh thyme, lemon zest</li>
+                            <li>Sea salt, black pepper</li>
+                        </ul>
+                        <h4>Preparation</h4>
+                        <p>Marinate 15 min → Grill 6 min/side → Serve with lemon wedge.</p>
+                    </div>
+                </div>
+
+                <!-- Meal 2 -->
+                <div class="meal-card animate-scale delay-1" data-meal="chicken">
+                    <img src="images/Menu/Steamed Basmati Rice.avif" alt="Grilled Chicken" />
+                    <div class="meal-header">
+                        <h3>Grilled Chicken Breast</h3>
+                        <span class="total-cal">320 cal</span>
+                    </div>
+                    <div class="macros">
+                        <div class="macro">
+                            <span>Protein</span>
+                            <div class="progress protein">
+                                <div style="width: 80%"></div>
+                            </div>
+                            <span>45g</span>
+                        </div>
+                        <div class="macro">
+                            <span>Carbs</span>
+                            <div class="progress carbs">
+                                <div style="width: 10%"></div>
+                            </div>
+                            <span>6g</span>
+                        </div>
+                        <div class="macro">
+                            <span>Fats</span>
+                            <div class="progress fats">
+                                <div style="width: 10%"></div>
+                            </div>
+                            <span>10g</span>
+                        </div>
+                    </div>
+                    <button class="btn-details">View Full Details</button>
+                    <div class="details-panel">
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>Chicken breast (180g)</li>
+                            <li>Garlic, paprika, olive oil</li>
+                        </ul>
+                        <h4>Preparation</h4>
+                        <p>Season → Grill 7 min/side → Rest 3 min.</p>
+                    </div>
+                </div>
+
+                <!-- Meal 3 -->
+                <div class="meal-card animate-scale delay-2" data-meal="quinoa">
+                    <img src="images/Menu/Quinoa & Veggie Bowl.avif" alt="Quinoa Bowl" />
+                    <div class="meal-header">
+                        <h3>Quinoa & Veggie Bowl</h3>
+                        <span class="total-cal">180 cal</span>
+                    </div>
+                    <div class="macros">
+                        <div class="macro">
+                            <span>Protein</span>
+                            <div class="progress protein">
+                                <div style="width: 40%"></div>
+                            </div>
+                            <span>8g</span>
+                        </div>
+                        <div class="macro">
+                            <span>Carbs</span>
+                            <div class="progress carbs">
+                                <div style="width: 55%"></div>
+                            </div>
+                            <span>28g</span>
+                        </div>
+                        <div class="macro">
+                            <span>Fats</span>
+                            <div class="progress fats">
+                                <div style="width: 5%"></div>
+                            </div>
+                            <span>4g</span>
+                        </div>
+                    </div>
+                    <button class="btn-details">View Full Details</button>
+                    <div class="details-panel">
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>Quinoa (50g dry)</li>
+                            <li>Broccoli, cherry tomatoes, olive oil</li>
+                        </ul>
+                        <h4>Preparation</h4>
+                        <p>Boil quinoa → Sauté veggies → Mix with lemon dressing.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-enhanced">
+        <!-- نفس الفوتر المحسّن -->
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/nutrition.js"></script>
+</body>
+
+</html>
